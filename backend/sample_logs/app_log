@@ -1,0 +1,7 @@
+INFO: Application started
+INFO: User login successful
+WARNING: High memory usage detected
+ERROR: Database connection failed
+ERROR: API timeout occurred
+CRITICAL: Service crashed unexpectedly
+INFO: Request completed

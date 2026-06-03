@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0b1220;
+    color: white;
+}
+
+.topbar {
+    background: #111a2e;
+    padding: 15px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    padding: 20px;
+}
+
+.card {
+    background: #111a2e;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card h3 {
+    margin: 0;
+    font-size: 14px;
+    color: #aaa;
+}
+
+.card div {
+    font-size: 28px;
+    margin-top: 10px;
+}
+
+.red { border: 1px solid #ef4444; }
+.orange { border: 1px solid #f59e0b; }
+.green { border: 1px solid #22c55e; }
+
+.section {
+    padding: 20px;
+}
+
+#incidents {
+    background: #111a2e;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.incident {
+    padding: 10px;
+    border-bottom: 1px solid #1f2a44;
+}
+
+.badge {
+    padding: 3px 8px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.sev1 { background: #ef4444; }
+.sev2 { background: #f59e0b; }
+.sev3 { background: #22c55e; }

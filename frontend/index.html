@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Incident Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+    <h2>AI Incident Observability Dashboard</h2>
+</div>
+
+<div class="grid">
+
+    <div class="card">
+        <h3>Total Incidents</h3>
+        <div id="total">0</div>
+    </div>
+
+    <div class="card red">
+        <h3>SEV-1 Critical</h3>
+        <div id="sev1">0</div>
+    </div>
+
+    <div class="card orange">
+        <h3>SEV-2 High</h3>
+        <div id="sev2">0</div>
+    </div>
+
+    <div class="card green">
+        <h3>SEV-3 Low</h3>
+        <div id="sev3">0</div>
+    </div>
+
+</div>
+
+<div class="section">
+    <h3>Recent Incidents</h3>
+    <div id="incidents"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
